@@ -1,0 +1,6 @@
+2026-12-11 09:00:00 INFO Server started
+2026-12-11 09:01:00 WARNING Disk usage is 80 percent
+2026-12-11 09:02:00 ERROR Database timeout
+2026-12-11 09:03:00 ERROR Database timeout
+2026-12-11 09:04:00 INFO Request served
+2026-12-11 09:05:00 ERROR Invalid login token
